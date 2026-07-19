@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Your Toolkit | Building Websites with AI</title>
+<title>Your Toolkit | Building Websites & Apps with AI</title>
 <style>
 :root {
   --bg: #f7fbff;
@@ -119,7 +119,7 @@ footer { padding: 2rem 0 2.5rem; color: var(--muted); }
       <div>
         <div class="eyebrow"><span class="lang-en">Part 2</span><span class="lang-zh">第二部分</span></div>
         <h1 class="display"><span class="lang-en">Your toolkit: the pieces you actually click, type, and rely on daily.</span><span class="lang-zh">你的工具箱：你每天真正在点、在用、在依赖的那些东西。</span></h1>
-        <p class="lead"><span class="lang-en">Agent, skill, command, CLI, extension &mdash; these words show up constantly around tools like Claude Code, VS Code, and Base44. Here's what each one actually means for you, the person building the site.</span><span class="lang-zh">Agent、skill、command、CLI、extension——这些词在 Claude Code、VS Code、Base44 这些工具周围随处可见。这里讲清楚，对正在搭建网站的你来说，它们各自到底意味着什么。</span></p>
+        <p class="lead"><span class="lang-en">Agent, skill, command, CLI, extension &mdash; these words show up constantly around tools like Claude Code, VS Code, and Base44. Here's what each one actually means for you, the person building it.</span><span class="lang-zh">Agent、skill、command、CLI、extension——这些词在 Claude Code、VS Code、Base44 这些工具周围随处可见。这里讲清楚，对正在搭建产品的你来说，它们各自到底意味着什么。</span></p>
         <div class="hero-actions">
           <a class="btn" href="index.html"><span class="lang-en">Back to overview</span><span class="lang-zh">返回首页</span></a>
         </div>
@@ -137,37 +137,37 @@ footer { padding: 2rem 0 2.5rem; color: var(--muted); }
         <div class="tag"><span class="lang-en">Concept</span><span class="lang-zh">概念</span></div>
         <h3><span class="lang-en">Agent</span><span class="lang-zh">Agent（智能体）</span></h3>
         <p class="muted"><span class="lang-en">An agent is an AI that takes multiple steps toward a goal on its own &mdash; opening files, editing code, running commands, checking its own work &mdash; instead of just describing what you should do.</span><span class="lang-zh">Agent 是一种能自主完成多个步骤去达成目标的 AI——打开文件、修改代码、执行命令、检查自己的成果——而不只是告诉你"你应该怎么做"。</span></p>
-        <p class="analogy"><span class="lang-en">When you ask Claude Code to "fix the broken language toggle," it doesn't just explain the fix in a chat bubble &mdash; it opens the files, edits the code, and checks its own work. That's the agent part.</span><span class="lang-zh">当你让 Claude Code"修复坏掉的语言切换"时，它不会只在聊天气泡里描述修复方案——它会直接打开文件、修改代码、检查自己的成果。这就是 agent 的体现。</span></p>
+        <p class="analogy"><span class="lang-en">Like hiring a private cook instead of just reading a cookbook: you say "make dinner for six," and the cook goes shopping, cooks every course, and plates it &mdash; instead of just handing you a recipe to follow yourself.</span><span class="lang-zh">就像雇一位私人厨师，而不只是翻一本菜谱：你说"给六个人做顿晚餐"，厨师就会去买菜、把每道菜都做好、摆好盘——而不是只丢给你一份食谱让你自己动手。</span></p>
       </article>
       <article class="card">
         <div class="tag"><span class="lang-en">Concept</span><span class="lang-zh">概念</span></div>
         <h3><span class="lang-en">Skill</span><span class="lang-zh">Skill（技能）</span></h3>
-        <p class="muted"><span class="lang-en">A skill is a saved playbook an agent can load for a specific kind of job, so it follows a proven process instead of improvising from scratch every time.</span><span class="lang-zh">Skill 是 agent 可以为某类特定工作调用的一份"已保存的作业手册"，让它遵循一套验证过的流程，而不是每次都临时摸索。</span></p>
-        <p class="analogy"><span class="lang-en">Like the "code-review" skill that runs a structured check for bugs, or a design skill that enforces a house style before a page ships &mdash; a checklist the agent follows so the result is more consistent.</span><span class="lang-zh">比如"code-review"这个 skill，会对代码做一次结构化的排查；或者某个设计 skill，会在页面上线前强制执行统一的视觉规范——就是让 agent 遵循的一份清单，让结果更稳定一致。</span></p>
+        <p class="muted"><span class="lang-en">A skill is a set of instructions the agent follows to reach a result.</span><span class="lang-zh">Skill 就是 agent 为了达成某个结果而遵循的一套指令。</span></p>
+        <p class="analogy"><span class="lang-en">Like a recipe for baking a cake: a list of steps that, followed in order, reliably produces the same cake every time.</span><span class="lang-zh">就像烤蛋糕的食谱：按顺序照着做，每次都能稳定地做出同样的蛋糕。</span></p>
       </article>
       <article class="card">
         <div class="tag"><span class="lang-en">Concept</span><span class="lang-zh">概念</span></div>
         <h3><span class="lang-en">Command</span><span class="lang-zh">Command（命令）</span></h3>
         <p class="muted"><span class="lang-en">A command is a direct shortcut &mdash; often starting with a slash, like <code>/code-review</code> &mdash; that tells the tool exactly which pre-built task to run, instead of describing it in a full sentence.</span><span class="lang-zh">Command 是一种直接的快捷方式——通常以斜杠开头，比如 <code>/code-review</code>——用来明确告诉工具该运行哪个预设好的任务，而不需要你写一整句话去描述。</span></p>
-        <p class="analogy"><span class="lang-en">Like pressing a labeled button on a remote control: typing <code>/code-review</code> runs the same review every time, instead of hoping a plain-English request gets interpreted the same way twice.</span><span class="lang-zh">就像按下遥控器上标注清楚的按钮：输入 <code>/code-review</code> 每次都会运行同样的审查流程，而不必寄希望于一句普通话每次都被理解成同样的意思。</span></p>
+        <p class="analogy"><span class="lang-en">Like a preset button on a rice cooker: press "sushi rice" and it runs the exact same program every time, instead of you explaining from scratch how you want the rice cooked.</span><span class="lang-zh">就像电饭煲上的预设按钮：按下"寿司米"，它每次都会运行同一套程序，而不需要你每次都从头解释想要怎么煮米饭。</span></p>
       </article>
       <article class="card">
         <div class="tag"><span class="lang-en">Concept</span><span class="lang-zh">概念</span></div>
         <h3><span class="lang-en">CLI</span><span class="lang-zh">CLI（命令行界面）</span></h3>
         <p class="muted"><span class="lang-en">A CLI (command-line interface) is a text-based way to run a tool: you type instructions into a terminal instead of clicking through menus. Claude Code itself runs as a CLI.</span><span class="lang-zh">CLI（命令行界面）是一种以文字方式运行工具的形式：你在终端里输入指令，而不是在菜单里点来点去。Claude Code 本身就是以 CLI 的形式运行的。</span></p>
-        <p class="analogy"><span class="lang-en">Like typing <code>git commit</code> instead of clicking a save icon in a graphical app &mdash; more typing up front, but precise and scriptable once you know the commands.</span><span class="lang-zh">就像输入 <code>git commit</code>，而不是在图形界面里点一个保存图标——一开始要多打些字，但一旦熟悉了命令，就会变得精确又可编写脚本。</span></p>
+        <p class="analogy"><span class="lang-en">Like calling out your order straight to the kitchen &mdash; "one medium-rare steak, no onions" &mdash; instead of pointing at pictures on a menu: more to say up front, but precise once you know how the kitchen "speaks."</span><span class="lang-zh">就像直接对着后厨报出你的点单——"一份五分熟牛排，不要洋葱"——而不是在菜单上指着图片点菜：一开始要多说几句，但一旦熟悉了"后厨的语言"，就会变得精确许多。</span></p>
       </article>
       <article class="card">
         <div class="tag"><span class="lang-en">Concept</span><span class="lang-zh">概念</span></div>
         <h3><span class="lang-en">Extension</span><span class="lang-zh">Extension（扩展）</span></h3>
         <p class="muted"><span class="lang-en">An extension is an add-on that plugs into an app you already use, like VS Code, to give it new capabilities without rebuilding the app itself.</span><span class="lang-zh">Extension 是插入你已经在用的应用（比如 VS Code）的一个附加组件，能在不重建整个应用的前提下为它添加新功能。</span></p>
-        <p class="analogy"><span class="lang-en">Besides the terminal CLI, Claude Code also ships as a VS Code extension, so the same agent lives right in your editor sidebar instead of a separate window &mdash; like adding a specialized attachment to a power drill you already own.</span><span class="lang-zh">除了终端 CLI，Claude Code 也有 VS Code 扩展版本，让同一个 agent 直接出现在你编辑器的侧边栏里，而不是单独开一个窗口——就像给你已经拥有的电钻加装一个专用配件。</span></p>
+        <p class="analogy"><span class="lang-en">Besides the terminal CLI, Claude Code also ships as a VS Code extension, so the same agent lives right in your editor sidebar instead of a separate window &mdash; like a stand-mixer attachment that turns your mixer into a pasta roller: the mixer still works the same, the new attachment just gives it one more thing it can do.</span><span class="lang-zh">除了终端 CLI，Claude Code 也有 VS Code 扩展版本，让同一个 agent 直接出现在你编辑器的侧边栏里，而不是单独开一个窗口——就像给厨师机装上一个压面配件：厨师机本身没变，只是多了一项它能做的事。</span></p>
       </article>
       <article class="card">
         <div class="tag"><span class="lang-en">Concept</span><span class="lang-zh">概念</span></div>
         <h3><span class="lang-en">AI app builder (e.g. Base44)</span><span class="lang-zh">AI 应用构建器（例如 Base44）</span></h3>
         <p class="muted"><span class="lang-en">A different kind of tool from a coding agent: instead of editing code file by file, it generates and edits a whole app from a description, and often hides the code entirely.</span><span class="lang-zh">这是一种和编码 agent 不同的工具：它不是逐个文件地修改代码，而是根据描述直接生成和编辑整个应用，往往还会把代码完全隐藏起来。</span></p>
-        <p class="analogy"><span class="lang-en">Like ordering a fully furnished apartment instead of hiring a contractor to build one wall at a time. Faster to get something working, but you have less say over exactly how each piece was built.</span><span class="lang-zh">就像直接订购一套精装公寓，而不是雇一位承包商一面墙一面墙地砌。上手更快，能更早看到成果，但你对每个细节具体是怎么做出来的，掌控度会更低。</span></p>
+        <p class="analogy"><span class="lang-en">Like ordering a fully-cooked meal kit delivered to your door instead of shopping and cooking every ingredient yourself: faster to get dinner on the table, but you have less say over exactly how each part was made.</span><span class="lang-zh">就像直接订一份已经做好、送到家门口的餐食套餐，而不是自己去买菜、亲手烹饪每一样食材：上桌更快，但你对每个环节具体是怎么做出来的，掌控度会更低。</span></p>
       </article>
     </div>
   </section>
